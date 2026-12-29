@@ -1,0 +1,1 @@
+import{readdirSync as R,readFileSync as F,writeFileSync as W,mkdirSync as M}from"fs";let i=process.env.MAKEFUN_INPUT_DIR||"/input",o=process.env.MAKEFUN_OUTPUT_DIR||"/output";M(o,{recursive:true});for(let f of R(i))W(o+"/"+f.replace(/\.in$/,".out"),F(i+"/"+f,"utf8").replace(/\n$/,"").replace(/[a-z]/gi,c=>c<="Z"?c.toLowerCase():c.toUpperCase())+"\n");
